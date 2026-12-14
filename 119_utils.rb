@@ -61,5 +61,3 @@ def replace_legacy_stacks(root_path)
         end
     end
 end
-
-replace_legacy_mats("/Users/austinmayes/Projects/Java/Ziax 1.19/Core/CubeCraftCore/Core/Common/src/main/java/net/cubecraft/loot/items/cages/animations/halloween")
